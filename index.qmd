@@ -28,6 +28,8 @@ listing:
       # - "!calcofi/calcofi.qmd"
       - databases/*.qmd
       - "!databases/databases.qmd"
+      - workflows/*.qmd
+      - "!workflows/workflows.qmd"
   - id: bytable
     type: table
     table-hover: true
@@ -52,6 +54,8 @@ listing:
       # - "!ce/ce.qmd"
       - databases/*.qmd
       - "!databases/databases.qmd"
+      - workflows/*.qmd
+      - "!workflows/workflows.qmd"
   - id: byblog
     type: default
     categories: unnumbered
@@ -71,6 +75,8 @@ listing:
       # - calcofi/*.qmd
       - databases/*.qmd
       - "!databases/databases.qmd"
+      - workflows/*.qmd
+      - "!workflows/workflows.qmd"
 include-after-body: clear-filter.html
 ---
 

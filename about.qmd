@@ -23,4 +23,5 @@ listing:
       # - "calcofi/calcofi.qmd"
       # - "ce/ce.qmd"
       - "databases/databases.qmd"
+      - "workflows/workflows.qmd"
 ---

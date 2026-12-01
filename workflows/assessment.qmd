@@ -1,0 +1,27 @@
+---
+title: "Assessment"
+sidebar: main-docs
+format:
+  html:
+    toc: true
+    toc-depth: 5
+    grid:
+      body-width: 1200px
+image: images/Assessment_Icon.jpg
+categories: [workflows,cetacean,monkseal,turtle,UMS,acoustics]
+description: Assessment workflow development for all species
+contact: Amanda Bradford & Summer Martin
+---
+![](images/Assessment_Icon.jpg){fig-align="left" width="151"}
+
+### Ideal Vision
+
+* Automated and reproducible pipeline from field data to analysis reports that are repeated (e.g., abundance estimates, injury determination reports) and from analysis results to SARs; data dashboards or other applicable products are maintained with long-term derived datasets for stakeholder access
+
+### Proposed System
+
+* ???
+
+### Proposed Front-End
+
+* ???
