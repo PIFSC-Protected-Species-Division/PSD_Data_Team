@@ -2,19 +2,23 @@
   {
     "listing": "/index.html",
     "items": [
+      "/workflows/AC_Humpback_workflow.html",
+      "/workflows/assessment.html",
       "/databases/BioSamples.html",
       "/databases/CampGear.html",
       "/databases/CetaceanGear.html",
       "/databases/Cetaceans.html",
       "/databases/Makara.html",
       "/databases/SPA.html",
-      "/databases/TDPS.html"
+      "/databases/TDPS.html",
+      "/workflows/turtle_1_workflow.html"
     ]
   },
   {
     "listing": "/about.html",
     "items": [
-      "/databases/databases.html"
+      "/databases/databases.html",
+      "/workflows/workflows.html"
     ]
   }
 ]
