@@ -1,0 +1,27 @@
+---
+title: "Acoustics: Humpback Workflow"
+sidebar: main-docs
+format:
+  html:
+    toc: true
+    toc-depth: 5
+    grid:
+      body-width: 1200px
+image: images/AC_Humpback_Workflow.jpg
+categories: [workflows,cetacean,acoustics]
+description: Assessment workflow development for all species
+contact: Ann Allen
+---
+![](images/AC_Humpback_Workflow.jpg){fig-align="left" width="151"}
+
+### Ideal Vision
+
+
+
+### Proposed System
+
+* ???
+
+### Proposed Front-End
+
+* ???

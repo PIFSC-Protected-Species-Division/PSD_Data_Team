@@ -1,0 +1,27 @@
+---
+title: "Turtle Field Data Collection Workflow"
+sidebar: main-docs
+format:
+  html:
+    toc: true
+    toc-depth: 5
+    grid:
+      body-width: 1200px
+image: images/Turtle_Workflow.jpg
+categories: [workflows,turtle]
+description: Assessment workflow development for all species
+contact: Marylou Staman
+---
+![](images/Turtle_Workflow.jpg){fig-align="left" width="151"}
+
+### Ideal Vision
+
+![](images/Turtle_workflow.png){fig-align="left" width="151"}
+
+### Proposed System
+
+* ???
+
+### Proposed Front-End
+
+* ???
