@@ -12,16 +12,17 @@ categories: [workflows,turtle]
 description: Assessment workflow development for all species
 contact: Marylou Staman
 ---
+
 ![](images/Turtle_Workflow.jpg){fig-align="left" width="151"}
 
 ### Ideal Vision
 
-![](images/Turtle_workflow.png){fig-align="left" width="151"}
+![](images/Turtle_workflow.png){fig-align="left"}
 
 ### Proposed System
 
-* ???
+- ???
 
 ### Proposed Front-End
 
-* ???
+- ???

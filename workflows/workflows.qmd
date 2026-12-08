@@ -13,4 +13,26 @@ description: Protected Species Division Workflows
 ---
 ![](images/Workflow_Icon.jpg){fig-align="left" width="151"}
 
+Tools for developing workflows:
 
+PAM-SI's Build a Workflow [Website](https://nmfs-ost.github.io/PAM-workflows-template/)
+
+Stand alone app to draw out a workflow: [Draw.io](https://app.diagrams.net/)
+
+1. Map Out Your Process
+
+- Define the goal: Decide if it is a one-off project with a clear end or an ongoing process (like approvals or requests).
+- List every step: Write down what happens from start to finish, who owns each step, and what inputs or outputs are needed.
+- Spot bottlenecks: Look for slow hand-offs, duplicate work, or approval delays you can remove or automate.
+- Sketch it visually: Use ovals for start and end points, rectangles for steps, and diamonds for decisions.
+
+2. Build the Workflow
+
+- Start simple: Build the core path first, then layer in extra conditions, notifications, or branches. 
+- Set triggers and actions: If you are automating tasks, pick what starts the workflow (a trigger, like a form submission, new data upload, analysis completed) and what happens next (actions, like sending a message or updating a list). 
+- Use templates: You do not always have to start from a blank screen—many tools let you start from a template or describe what you want in plain words. If you want to build or host an automated workflow tool yourself.
+
+3. Test and Launch
+
+- Run test cases: Walk through normal scenarios and edge cases to make sure data passes cleanly and nothing loops infinitely.
+- Share and refine: Roll it out to your team, gather feedback, and tweak steps as your needs change. 

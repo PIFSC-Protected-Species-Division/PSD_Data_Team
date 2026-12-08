@@ -19,13 +19,6 @@ listing:
     filter-ui: true
     fields: [image,title,description,categories]
     contents:
-      # - amlr/*.qmd
-      # - "!amlr/amlr.qmd"
-      # - sos/*.qmd
-      # - "!sos/sos.qmd"
-      # - gcp/*.qmd
-      # - calcofi/*.qmd
-      # - "!calcofi/calcofi.qmd"
       - databases/*.qmd
       - "!databases/databases.qmd"
       - workflows/*.qmd
@@ -43,15 +36,6 @@ listing:
     filter-ui: true
     fields: [image,title,contact,description,categories]
     contents:
-      # - amlr/*.qmd
-      # - "!amlr/amlr.qmd"
-      # - sos/*.qmd
-      # - "!sos/sos.qmd"
-      # - gcp/*.qmd
-      # - calcofi/*.qmd
-      # - "!calcofi/calcofi.qmd"
-      # - ce/*.qmd
-      # - "!ce/ce.qmd"
       - databases/*.qmd
       - "!databases/databases.qmd"
       - workflows/*.qmd
@@ -67,12 +51,6 @@ listing:
     filter-ui: true
     fields: [image,title,contact,description,categories,filename,file-modified]
     contents:
-      # - amlr/*.qmd
-      # - "!amlr/amlr.qmd"
-      # - sos/*.qmd
-      # - "!sos/sos.qmd"
-      # - gcp/*.qmd
-      # - calcofi/*.qmd
       - databases/*.qmd
       - "!databases/databases.qmd"
       - workflows/*.qmd

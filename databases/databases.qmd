@@ -11,6 +11,15 @@ image: images/Database_Icon.jpg
 categories: [databases,cetacean,monkseal,turtle,UMS,acoustics]
 description: Protected Species Division Databases
 ---
+
 ![](images/Database_Icon.jpg){fig-align="left" width="151"}
 
-
+| Database Systems | Current System | Proposed Database | Proposed Front-End |
+|----|----|----|----|
+| SPA | Access | TBD (Oracle?) | TBD |
+| TDPS | Access | TBD (Oracle?) | TBD |
+| Cetaceans | Access (not fully developed) FileMaker/Go | TBD (Oracle?) | TBD |
+| Camp Gear | Access | TBD (Oracle?) | TBD |
+| Cetacean Gear | Google Sheet | TBD (Oracle?) | TBD |
+| Biological Samples | Freezerworks/Google Sheets | TBD (Oracle - Incorporated into SPA) | TBD |
+| Markara | Google BigQuery; PostgreSQL | Makara Portal | PACM |

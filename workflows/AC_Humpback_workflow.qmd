@@ -12,16 +12,17 @@ categories: [workflows,cetacean,acoustics]
 description: Assessment workflow development for all species
 contact: Ann Allen
 ---
+
 ![](images/AC_Humpback_Workflow.jpg){fig-align="left" width="151"}
 
 ### Ideal Vision
 
-
+![](images/Humpback_Workflow_Info.png){fig-align="left"}
 
 ### Proposed System
 
-* ???
+- ???
 
 ### Proposed Front-End
 
-* ???
+- ???
