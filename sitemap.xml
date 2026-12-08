@@ -2,150 +2,66 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/people.html</loc>
-    <lastmod>2026-12-02T01:07:35.970Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/sos/env_glider.html</loc>
-    <lastmod>2026-12-02T01:07:35.972Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/sos/acoustic_mooring.html</loc>
-    <lastmod>2026-12-02T01:07:35.972Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/sos/optic_glider.html</loc>
-    <lastmod>2026-12-02T01:07:35.982Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/amlr/krill.html</loc>
-    <lastmod>2026-12-02T01:07:35.890Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/amlr/seabird.html</loc>
-    <lastmod>2026-12-02T01:07:35.890Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/amlr/amlr.html</loc>
-    <lastmod>2026-12-02T01:07:35.881Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/amlr/pinniped.html</loc>
-    <lastmod>2026-12-02T01:07:35.890Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/amlr/lipid.html</loc>
-    <lastmod>2026-12-02T01:07:35.890Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/amlr/uas.html</loc>
-    <lastmod>2026-12-02T01:07:35.890Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/calcofi/calcofi_databases.html</loc>
-    <lastmod>2026-12-02T01:07:35.892Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/workflows/turtle_1_workflow.html</loc>
-    <lastmod>2026-12-02T01:07:36.009Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/workflows/AC_Humpback_workflow.html</loc>
-    <lastmod>2026-12-02T01:07:35.982Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/index.html</loc>
-    <lastmod>2026-12-02T01:07:35.970Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/SPA.html</loc>
-    <lastmod>2026-12-02T01:07:35.893Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/CampGear.html</loc>
-    <lastmod>2026-12-02T01:07:35.893Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/Cetaceans.html</loc>
-    <lastmod>2026-12-02T01:07:35.893Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/Makara.html</loc>
-    <lastmod>2026-12-02T01:07:35.893Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/resources.html</loc>
-    <lastmod>2026-12-02T01:07:35.970Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/about.html</loc>
-    <lastmod>2026-12-02T01:07:35.880Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/TDPS.html</loc>
-    <lastmod>2026-12-02T01:07:35.893Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/CetaceanGear.html</loc>
-    <lastmod>2026-12-02T01:07:35.893Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/BioSamples.html</loc>
-    <lastmod>2026-12-02T01:07:35.892Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/databases.html</loc>
-    <lastmod>2026-12-02T01:07:35.893Z</lastmod>
-  </url>
-  <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/workflows/assessment.html</loc>
-    <lastmod>2026-12-02T01:07:35.983Z</lastmod>
+    <lastmod>2026-12-08T03:42:58.721Z</lastmod>
   </url>
   <url>
     <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/workflows/workflows.html</loc>
-    <lastmod>2026-12-02T01:07:36.009Z</lastmod>
+    <lastmod>2026-12-08T03:42:58.748Z</lastmod>
   </url>
   <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/ce/ce.html</loc>
-    <lastmod>2026-12-02T01:07:35.892Z</lastmod>
+    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/workflows/assessment.html</loc>
+    <lastmod>2026-12-08T03:42:58.723Z</lastmod>
   </url>
   <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/calcofi/calcofi.html</loc>
-    <lastmod>2026-12-02T01:07:35.892Z</lastmod>
+    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/databases.html</loc>
+    <lastmod>2026-12-08T03:42:58.648Z</lastmod>
   </url>
   <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/amlr/finfish.html</loc>
-    <lastmod>2026-12-02T01:07:35.881Z</lastmod>
+    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/BioSamples.html</loc>
+    <lastmod>2026-12-08T03:42:58.647Z</lastmod>
   </url>
   <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/amlr/video.html</loc>
-    <lastmod>2026-12-02T01:07:35.890Z</lastmod>
+    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/CetaceanGear.html</loc>
+    <lastmod>2026-12-08T03:42:58.648Z</lastmod>
   </url>
   <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/amlr/bio-logger.html</loc>
-    <lastmod>2026-12-02T01:07:35.881Z</lastmod>
+    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/TDPS.html</loc>
+    <lastmod>2026-12-08T03:42:58.648Z</lastmod>
   </url>
   <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/amlr/seafloor_imagery.html</loc>
-    <lastmod>2026-12-02T01:07:35.890Z</lastmod>
+    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/about.html</loc>
+    <lastmod>2026-12-08T03:42:58.647Z</lastmod>
   </url>
   <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/amlr/cruise.html</loc>
-    <lastmod>2026-12-02T01:07:35.881Z</lastmod>
+    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/resources.html</loc>
+    <lastmod>2026-12-08T03:42:58.721Z</lastmod>
   </url>
   <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/sos/env_mooring.html</loc>
-    <lastmod>2026-12-02T01:07:35.972Z</lastmod>
+    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/Makara.html</loc>
+    <lastmod>2026-12-08T03:42:58.648Z</lastmod>
   </url>
   <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/sos/acoustic_glider.html</loc>
-    <lastmod>2026-12-02T01:07:35.972Z</lastmod>
+    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/Cetaceans.html</loc>
+    <lastmod>2026-12-08T03:42:58.648Z</lastmod>
   </url>
   <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/sos/sos.html</loc>
-    <lastmod>2026-12-02T01:07:35.982Z</lastmod>
+    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/CampGear.html</loc>
+    <lastmod>2026-12-08T03:42:58.648Z</lastmod>
   </url>
   <url>
-    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/gcp/gcp.html</loc>
-    <lastmod>2026-12-02T01:07:35.943Z</lastmod>
+    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/databases/SPA.html</loc>
+    <lastmod>2026-12-08T03:42:58.648Z</lastmod>
+  </url>
+  <url>
+    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/index.html</loc>
+    <lastmod>2026-12-08T03:42:58.721Z</lastmod>
+  </url>
+  <url>
+    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/workflows/AC_Humpback_workflow.html</loc>
+    <lastmod>2026-12-08T03:42:58.722Z</lastmod>
+  </url>
+  <url>
+    <loc>https://PIFSC-Protected-Species-Division.github.io/PSD_Data_Team/workflows/turtle_1_workflow.html</loc>
+    <lastmod>2026-12-08T03:42:58.748Z</lastmod>
   </url>
 </urlset>

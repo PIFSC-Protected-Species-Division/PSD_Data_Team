@@ -1,5 +1,12 @@
 [
   {
+    "listing": "/about.html",
+    "items": [
+      "/databases/databases.html",
+      "/workflows/workflows.html"
+    ]
+  },
+  {
     "listing": "/index.html",
     "items": [
       "/workflows/AC_Humpback_workflow.html",
@@ -12,13 +19,6 @@
       "/databases/SPA.html",
       "/databases/TDPS.html",
       "/workflows/turtle_1_workflow.html"
-    ]
-  },
-  {
-    "listing": "/about.html",
-    "items": [
-      "/databases/databases.html",
-      "/workflows/workflows.html"
     ]
   }
 ]

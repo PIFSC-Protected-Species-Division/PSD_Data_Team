@@ -7,123 +7,53 @@
     "text": "Back to top"
   },
   {
-    "objectID": "sos/env_glider.html",
-    "href": "sos/env_glider.html",
-    "title": "Environmental Glider",
+    "objectID": "workflows/workflows.html",
+    "href": "workflows/workflows.html",
+    "title": "Workflows",
     "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\n\nRaw data all in prod buckets. Working through backlog of delayed data\nWhere does data go: https://swfsc.github.io/glider-lab-manual/content/data-management.html\nBase processing with https://github.com/SWFSC/esdglider\nWorking on processing documentation\nGoals:\n\nScience profiles to IOOS, in delayed and moving forward in rt\nOther data products (eg, raw timeseries, full science timeseries, to ESD/SOS-specific ERDDAP\n\n\n\n\n\n Back to top"
+    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\nTools for developing workflows:\nPAM-SI’s Build a Workflow Website\nStand alone app to draw out a workflow: Draw.io\n\nMap Out Your Process\n\n\nDefine the goal: Decide if it is a one-off project with a clear end or an ongoing process (like approvals or requests).\nList every step: Write down what happens from start to finish, who owns each step, and what inputs or outputs are needed.\nSpot bottlenecks: Look for slow hand-offs, duplicate work, or approval delays you can remove or automate.\nSketch it visually: Use ovals for start and end points, rectangles for steps, and diamonds for decisions.\n\n\nBuild the Workflow\n\n\nStart simple: Build the core path first, then layer in extra conditions, notifications, or branches.\nSet triggers and actions: If you are automating tasks, pick what starts the workflow (a trigger, like a form submission, new data upload, analysis completed) and what happens next (actions, like sending a message or updating a list).\nUse templates: You do not always have to start from a blank screen—many tools let you start from a template or describe what you want in plain words. If you want to build or host an automated workflow tool yourself.\n\n\nTest and Launch\n\n\nRun test cases: Walk through normal scenarios and edge cases to make sure data passes cleanly and nothing loops infinitely.\nShare and refine: Roll it out to your team, gather feedback, and tweak steps as your needs change.\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "sos/acoustic_mooring.html",
-    "href": "sos/acoustic_mooring.html",
-    "title": "Active Acoustic Mooring",
+    "objectID": "workflows/assessment.html",
+    "href": "workflows/assessment.html",
+    "title": "Assessment",
     "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\n\nSome Google Drive, some GCS Buckets\nNeeds much cleaning time, and archiving.\nHopefully AA SI tie-ins\n\n\n\n\n Back to top"
+    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nIdeal Vision\n\nAutomated and reproducible pipeline from field data to analysis reports that are repeated (e.g., abundance estimates, injury determination reports) and from analysis results to SARs; data dashboards or other applicable products are maintained with long-term derived datasets for stakeholder access\n\n\n\nProposed System\n\n???\n\n\n\nProposed Front-End\n\n???\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "sos/optic_glider.html",
-    "href": "sos/optic_glider.html",
-    "title": "Optical Glider Data",
+    "objectID": "databases/databases.html",
+    "href": "databases/databases.html",
+    "title": "Databases",
     "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\nblog\n\nImagery all in prod buckets\nInstance of VIAME-Web deployed in prod project: https://swfsc.github.io/viame-web-noaa-gcp/\nERDDAP demo: https://oceanview.pfeg.noaa.gov/erddap/tabledap/esd_amlr_visual_zooplankton.html\nNeeds: See data scientist project\n\n\n\n\n Back to top"
+    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDatabase Systems\nCurrent System\nProposed Database\nProposed Front-End\n\n\n\n\nSPA\nAccess\nTBD (Oracle?)\nTBD\n\n\nTDPS\nAccess\nTBD (Oracle?)\nTBD\n\n\nCetaceans\nAccess (not fully developed) FileMaker/Go\nTBD (Oracle?)\nTBD\n\n\nCamp Gear\nAccess\nTBD (Oracle?)\nTBD\n\n\nCetacean Gear\nGoogle Sheet\nTBD (Oracle?)\nTBD\n\n\nBiological Samples\nFreezerworks/Google Sheets\nTBD (Oracle - Incorporated into SPA)\nTBD\n\n\nMarkara\nGoogle BigQuery; PostgreSQL\nMakara Portal\nPACM\n\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "amlr/krill.html",
-    "href": "amlr/krill.html",
-    "title": "Krill Models",
+    "objectID": "databases/BioSamples.html",
+    "href": "databases/BioSamples.html",
+    "title": "Biological Samples",
     "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\nPublished models\n\nCasal2 krill model\nMCMC analysis using Casal2 of krill spawning stock biomass and CCAMLR decision rules\nkrill length-frequencies from penguin diets years 1977-2020 added to model described in ’Casal-krill-model-mcmc\n\n\n\n\n Back to top"
+    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nCurrent System\n\nFreezerworks\n\nFreezerworks is currently shut down. Vikram pulled the data out of it into an Access database and made a crude front-end for the data so Claudia can verify the data is all there. This file is at A:drivesPIC PSD MonkSeal\n\n\nProposed System\n\nTBD (incorporated into SPA)\n\n\n\nProposed Front-End\n\nTBD\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "amlr/seabird.html",
-    "href": "amlr/seabird.html",
-    "title": "Seabird land-based studies",
+    "objectID": "databases/CetaceanGear.html",
+    "href": "databases/CetaceanGear.html",
+    "title": "Cetacean Gear",
     "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\nSeabird Research in the Antarctic\n\nTabular data: Excel ‘database’. Contractor working to migrate to SQL Server\nTrap camera imagery: Shared Drives\nOther: see bio-logger data, UAS imagery, underwater imagery\n\n\n\n\n Back to top"
+    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nCurrent System\n\nGoogle Sheet\n\n\n\nProposed System\n\nOracle\n\n\n\nProposed Front-End\n\n???\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "amlr/amlr.html",
-    "href": "amlr/amlr.html",
-    "title": "AMLR",
+    "objectID": "databases/TDPS.html",
+    "href": "databases/TDPS.html",
+    "title": "TDPS",
     "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\nDescription of the overall organization of the AMLR data.\nWho does what?\nCloud locations, etc.?\nLinks such as this:\nData in InPort\n\n\n\n Back to top"
+    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\nTDPS = Turtle Data Processing System\n\nCurrent System\n\nAccess\n\nLocation:\nFront-ends at: A:drivesPIC MTBAP Marine TurtleDatabase_KEEP\nUsers copy the appropriate file to their local computers and work from there\nWhat each file does\nTDPS_DataCorrections.accdb: Allows entry and edits to the Turtle database\nTDPS_EnterData.accdb: Only for data entry. Meant to be used by less experienced people\nTDPS_Queries.accdb: People can run their own queries on turtle data using the Google Gem made for that purpose. Queries can be saved and reused\nTDPS_Tablet.accdb: Simplified tablet data entry used in the field on tablets\nTDPS_DataCorrections - Japan: A version made for Japan to see if they can use it\nLOTUS.accdb: To access the LOTUS database run by PIRO.\nSetup-And-Run.ps1: Script that imports Google Sheets stranding data into TDPS. This data is now managed by PIRO and the data is no longer being imported into TDPS. So the script is currently not being used anymore. The script used to be manually run by Shawn when she had new data to import\nBack-end is at \\\\picqueenfish_VikramOnly.accdb\n\n\nProposed System\n\nTBD\n\n\n\nProposed Front-End\n\nTBD\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "amlr/pinniped.html",
-    "href": "amlr/pinniped.html",
-    "title": "Pinniped land-based studies",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "PIFSC: Protected Species Division Projects",
     "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\nPinniped Research in the Antarctic\n\nTabular data: SQL Server database, Access front end, Shiny app for access\n\nFront end: https://github.nmfs.local/sam-woodman/amlr-pinnipeds-database\nShiny app: https://github.com/SWFSC/tamatoamlr\n\nSamples: myriad in SWFSC collection, with collaborators\nField archives: Shared Drives\nOther: see bio-logger data, UAS imagery, underwater imagery\nPOC: Sam Woodman\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "amlr/lipid.html",
-    "href": "amlr/lipid.html",
-    "title": "Lipid analysis database",
-    "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\nLocal MS Access file, archived and in Shared Drive\nLipid content and stable isotopes of zooplankton during five winters around the northern Antarctic Peninsula\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "amlr/uas.html",
-    "href": "amlr/uas.html",
-    "title": "Uncrewed Aerial Systems (UAS) imagery",
-    "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\n\nShared Drives\nNot actively used\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "calcofi/calcofi_databases.html",
-    "href": "calcofi/calcofi_databases.html",
-    "title": "CalCOFI",
-    "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\n\nCalCOFI DB - Ichthyoplankton tows conducted using standardized CalCOFI methods (not just CalCOFI cruises proper, e.g. trawl cruises), 1951 to present. Primarily bongo tows but also manta, Calvet/pairovet, and a smattering of others.\nSQL Server DB on estrella-g\nCUFES - Continuous Underway Fish-Egg Sampler data, 1996-present. SQL Server DB on estrella-g\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "workflows/turtle_1_workflow.html",
-    "href": "workflows/turtle_1_workflow.html",
-    "title": "Turtle Field Data Collection Workflow",
-    "section": "",
-    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nIdeal Vision\n\n\n\n\n\n\n\nProposed System\n\n???\n\n\n\nProposed Front-End\n\n???\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "workflows/AC_Humpback_workflow.html",
-    "href": "workflows/AC_Humpback_workflow.html",
-    "title": "Acoustics: Humpback Workflow",
-    "section": "",
-    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nIdeal Vision\n\n\nProposed System\n\n???\n\n\n\nProposed Front-End\n\n???\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Data Inventory",
-    "section": "",
-    "text": "GridTableList\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nAcoustics: Humpback Workflow\n\n\n\nworkflows\n\ncetacean\n\nacoustics\n\n\n\nAssessment workflow development for all species\n\n\n\n\n\n\n\n\n\n\n\n\nAssessment\n\n\n\nworkflows\n\ncetacean\n\nmonkseal\n\nturtle\n\nUMS\n\nacoustics\n\n\n\nAssessment workflow development for all species\n\n\n\n\n\n\n\n\n\n\n\n\nBiological Samples\n\n\n\ndatabases\n\nmonkseal\n\nturtle\n\ncetacean\n\n\n\nBio samples database\n\n\n\n\n\n\n\n\n\n\n\n\nCamp Gear\n\n\n\ndatabases\n\nmonkseal\n\nturtle\n\n\n\nField camp gear database\n\n\n\n\n\n\n\n\n\n\n\n\nCetacean Gear\n\n\n\ndatabases\n\ncetacean\n\n\n\nCetacean visual survey field gear\n\n\n\n\n\n\n\n\n\n\n\n\nCetaceans\n\n\n\ndatabases\n\ncetacean\n\n\n\nCetacean Sighting Database\n\n\n\n\n\n\n\n\n\n\n\n\nMakara\n\n\n\ndatabases\n\ncetacean\n\nacoustics\n\n\n\nMakara Passive Acoustic Database\n\n\n\n\n\n\n\n\n\n\n\n\nSPA\n\n\n\ndatabases\n\nmonkseal\n\n\n\nHawaiian monk seal database\n\n\n\n\n\n\n\n\n\n\n\n\nTDPS\n\n\n\ndatabases\n\nturtle\n\n\n\nSea turtle database\n\n\n\n\n\n\n\n\n\n\n\n\nTurtle Field Data Collection Workflow\n\n\n\nworkflows\n\nturtle\n\n\n\nAssessment workflow development for all species\n\n\n\n\n\nNo matching items\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Categories\n      \n      \n        Contact\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n \n\n\n\nTitle\n\n\n\nContact\n\n\n\nDescription\n\n\n\nCategories\n\n\n\n\n\n\n\n\n\n\n\nCetacean Gear\n\n\nVikram Khurana\n\n\nCetacean visual survey field gear\n\n\ndatabases, cetacean\n\n\n\n\n\n\n\n\n\nCetaceans\n\n\nMarie Hill\n\n\nCetacean Sighting Database\n\n\ndatabases, cetacean\n\n\n\n\n\n\n\n\n\nMakara\n\n\nJennifer McCullough\n\n\nMakara Passive Acoustic Database\n\n\ndatabases, cetacean, acoustics\n\n\n\n\n\n\n\n\n\nSPA\n\n\nVikram Khurana\n\n\nHawaiian monk seal database\n\n\ndatabases, monkseal\n\n\n\n\n\n\n\n\n\nCamp Gear\n\n\nChristy Kozama\n\n\nField camp gear database\n\n\ndatabases, monkseal, turtle\n\n\n\n\n\n\n\n\n\nBiological Samples\n\n\nClaudia\n\n\nBio samples database\n\n\ndatabases, monkseal, turtle, cetacean\n\n\n\n\n\n\n\n\n\nTDPS\n\n\nVikram Khurana\n\n\nSea turtle database\n\n\ndatabases, turtle\n\n\n\n\n\n\n\n\n\nAcoustics: Humpback Workflow\n\n\nAnn Allen\n\n\nAssessment workflow development for all species\n\n\nworkflows, cetacean, acoustics\n\n\n\n\n\n\n\n\n\nAssessment\n\n\nAmanda Bradford & Summer Martin\n\n\nAssessment workflow development for all species\n\n\nworkflows, cetacean, monkseal, turtle, UMS, acoustics\n\n\n\n\n\n\n\n\n\nTurtle Field Data Collection Workflow\n\n\nMarylou Staman\n\n\nAssessment workflow development for all species\n\n\nworkflows, turtle\n\n\n\n\n\n\nNo matching items\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Categories\n      \n      \n        Contact\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nCetacean Gear\n\n\n\ndatabases\n\ncetacean\n\n\n\n\nCetacean visual survey field gear\n\n\n\n\n\n\nVikram Khurana\n\n\nCetaceanGear.qmd\n\n\n12/2/26, 1:07:35 AM\n\n\n\n\n\n\n\n\n\n\n\n\nCetaceans\n\n\n\ndatabases\n\ncetacean\n\n\n\n\nCetacean Sighting Database\n\n\n\n\n\n\nMarie Hill\n\n\nCetaceans.qmd\n\n\n12/2/26, 1:07:35 AM\n\n\n\n\n\n\n\n\n\n\n\n\nMakara\n\n\n\ndatabases\n\ncetacean\n\nacoustics\n\n\n\n\nMakara Passive Acoustic Database\n\n\n\n\n\n\nJennifer McCullough\n\n\nMakara.qmd\n\n\n12/2/26, 1:07:35 AM\n\n\n\n\n\n\n\n\n\n\n\n\nSPA\n\n\n\ndatabases\n\nmonkseal\n\n\n\n\nHawaiian monk seal database\n\n\n\n\n\n\nVikram Khurana\n\n\nSPA.qmd\n\n\n12/2/26, 1:07:35 AM\n\n\n\n\n\n\n\n\n\n\n\n\nCamp Gear\n\n\n\ndatabases\n\nmonkseal\n\nturtle\n\n\n\n\nField camp gear database\n\n\n\n\n\n\nChristy Kozama\n\n\nCampGear.qmd\n\n\n12/2/26, 1:07:35 AM\n\n\n\n\n\n\n\n\n\n\n\n\nBiological Samples\n\n\n\ndatabases\n\nmonkseal\n\nturtle\n\ncetacean\n\n\n\n\nBio samples database\n\n\n\n\n\n\nClaudia\n\n\nBioSamples.qmd\n\n\n12/2/26, 1:07:35 AM\n\n\n\n\n\n\n\n\n\n\n\n\nTDPS\n\n\n\ndatabases\n\nturtle\n\n\n\n\nSea turtle database\n\n\n\n\n\n\nVikram Khurana\n\n\nTDPS.qmd\n\n\n12/2/26, 1:07:35 AM\n\n\n\n\n\n\n\n\n\n\n\n\nAcoustics: Humpback Workflow\n\n\n\nworkflows\n\ncetacean\n\nacoustics\n\n\n\n\nAssessment workflow development for all species\n\n\n\n\n\n\nAnn Allen\n\n\nAC_Humpback_workflow.qmd\n\n\n12/2/26, 1:07:35 AM\n\n\n\n\n\n\n\n\n\n\n\n\nAssessment\n\n\n\nworkflows\n\ncetacean\n\nmonkseal\n\nturtle\n\nUMS\n\nacoustics\n\n\n\n\nAssessment workflow development for all species\n\n\n\n\n\n\nAmanda Bradford & Summer Martin\n\n\nassessment.qmd\n\n\n12/2/26, 1:07:35 AM\n\n\n\n\n\n\n\n\n\n\n\n\nTurtle Field Data Collection Workflow\n\n\n\nworkflows\n\nturtle\n\n\n\n\nAssessment workflow development for all species\n\n\n\n\n\n\nMarylou Staman\n\n\nturtle_1_workflow.qmd\n\n\n12/2/26, 1:07:36 AM\n\n\n\n\n\nNo matching items\n\n\n\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "databases/SPA.html",
-    "href": "databases/SPA.html",
-    "title": "SPA",
-    "section": "",
-    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\nSPA = Seal Processing App\n\nCurrent System\n\nAccess\n\nLocation: Front-ends are at A:drivesPIC PSD MonkSeal\nBack-end is at \\\\picqueenfish_be.accdb\nWhat each file does\nSPA: The main SPA front end. Used to enter and view data\nSPA - Error Checks: Used to run error checks while at IRC. It makes a local copy of the data and runs checks on them to make the process faster\nSPA_export: Used to run ASCII exports from SPA to work with SAS programs\nSPA_Queries: Used to run and save queries on an copy of the SPA data (backend is at \\picqueenfish_Queries_be.accdb)\nSPA_read-only: A read only copy of SPA used by Liz once in a while\nSPA - Mobile: Don’t think it is being used anymore. Used to sync with read only and very limited phone version of SPA\nSPA_export_field_camps: Don’t think it is being used anymore. Export for field camps to export their data\nUsers:\nFor NWHI: An island specific copy of SPA is made for each island when they go out in the field, which is then imported into the master database (at IRC) when the data returns. Brenda lets Vikram know when a dataset is ready to import and Vikram runs the import process. In the field SPA is accessible from multiple laptops in the islands if the field campers requested P2P networking of the laptops\nAt IRC, the database is stored on a shared windows drive and the front-ends are stored on each users computer to access the data\nThe islands we deploy to can vary every year from these one: FFS, LAY, LIS, PHR, KUR, Midway (MDY). We also visit Nihoa-Mokumanamana and Niihau sometimes\nFor MHI: The data is entered into SPA_MHI or imported from island/partner specific google sheets using import programs stored on and run from the virtual machine PICV026. The MHI programs are also stored at A:drivesPIC PSD MonkSeal\nThe import programs rely on a Devart ODBC driver for Google Sheets\n\n\nProposed System\n\nTBD\n\n\n\nProposed Front-End\n\nTBD\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "databases/CampGear.html",
-    "href": "databases/CampGear.html",
-    "title": "Camp Gear",
-    "section": "",
-    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nCurrent System\n\nAccess\n\nFront-end is at: A:drivesPIC PSDDatabase\\Gear_Database_over_VPN.accdb\nUsers copy this file to their local computers and work from there\nThe backend is at \\picqueenfish_Database_CURRENT_be.accdb\n\n\nProposed System\n\nTBD\n\n\n\nProposed Front-End\n\nTBD\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "databases/Cetaceans.html",
-    "href": "databases/Cetaceans.html",
-    "title": "Cetaceans",
-    "section": "",
-    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nCurrent System\n\nAccess (not fully developed) FileMaker/Go\n\n\n\nProposed System\n\nOracle\n\n\n\nProposed Front-End\n\n???\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "databases/Makara.html",
-    "href": "databases/Makara.html",
-    "title": "Makara",
-    "section": "",
-    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nCurrent System\n\nMakara Portal\n\nGoogle: BigQuery\nPostgreSQL\n\nNOAA Passive Acoustics\nPACM\n\nVisualization portal of all NMFS PAM data\n\n\n\n\n\n\n Back to top"
+    "text": "Databases\n\n\n\ndatabases\n\ncetacean\n\nmonkseal\n\nturtle\n\nUMS\n\nacoustics\n\n\n\nProtected Species Division Databases\n\n\n\n\n\n\n\n\n\n\n\n\nWorkflows\n\n\n\nworkflows\n\ncetacean\n\nmonkseal\n\nturtle\n\nUMS\n\nacoustics\n\n\n\nProtected Species Division Workflows\n\n\n\n\n\nNo matching items\n Back to top"
   },
   {
     "objectID": "resources.html",
@@ -161,136 +91,52 @@
     "text": "InPort Links\n\nCetaceans - Marianas"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "PIFSC: Protected Species Division Projects",
+    "objectID": "databases/Makara.html",
+    "href": "databases/Makara.html",
+    "title": "Makara",
     "section": "",
-    "text": "Databases\n\n\n\ndatabases\n\ncetacean\n\nmonkseal\n\nturtle\n\nUMS\n\nacoustics\n\n\n\nProtected Species Division Databases\n\n\n\n\n\n\n\n\n\n\n\n\nWorkflows\n\n\n\nworkflows\n\ncetacean\n\nmonkseal\n\nturtle\n\nUMS\n\nacoustics\n\n\n\nProtected Species Division Workflows\n\n\n\n\n\nNo matching items\n Back to top"
+    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nCurrent System\n\nMakara Portal\n\nGoogle: BigQuery\nPostgreSQL\n\nNOAA Passive Acoustics\nPACM\n\nVisualization portal of all NMFS PAM data\n\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "databases/TDPS.html",
-    "href": "databases/TDPS.html",
-    "title": "TDPS",
+    "objectID": "databases/Cetaceans.html",
+    "href": "databases/Cetaceans.html",
+    "title": "Cetaceans",
     "section": "",
-    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\nTDPS = Turtle Data Processing System\n\nCurrent System\n\nAccess\n\nLocation:\nFront-ends at: A:drivesPIC MTBAP Marine TurtleDatabase_KEEP\nUsers copy the appropriate file to their local computers and work from there\nWhat each file does\nTDPS_DataCorrections.accdb: Allows entry and edits to the Turtle database\nTDPS_EnterData.accdb: Only for data entry. Meant to be used by less experienced people\nTDPS_Queries.accdb: People can run their own queries on turtle data using the Google Gem made for that purpose. Queries can be saved and reused\nTDPS_Tablet.accdb: Simplified tablet data entry used in the field on tablets\nTDPS_DataCorrections - Japan: A version made for Japan to see if they can use it\nLOTUS.accdb: To access the LOTUS database run by PIRO.\nSetup-And-Run.ps1: Script that imports Google Sheets stranding data into TDPS. This data is now managed by PIRO and the data is no longer being imported into TDPS. So the script is currently not being used anymore. The script used to be manually run by Shawn when she had new data to import\nBack-end is at \\\\picqueenfish_VikramOnly.accdb\n\n\nProposed System\n\nTBD\n\n\n\nProposed Front-End\n\nTBD\n\n\n\n\n\n Back to top"
+    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nCurrent System\n\nAccess (not fully developed) FileMaker/Go\n\n\n\nProposed System\n\nOracle\n\n\n\nProposed Front-End\n\n???\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "databases/CetaceanGear.html",
-    "href": "databases/CetaceanGear.html",
-    "title": "Cetacean Gear",
+    "objectID": "databases/CampGear.html",
+    "href": "databases/CampGear.html",
+    "title": "Camp Gear",
     "section": "",
-    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nCurrent System\n\nGoogle Sheet\n\n\n\nProposed System\n\nOracle\n\n\n\nProposed Front-End\n\n???\n\n\n\n\n\n Back to top"
+    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nCurrent System\n\nAccess\n\nFront-end is at: A:drivesPIC PSDDatabase\\Gear_Database_over_VPN.accdb\nUsers copy this file to their local computers and work from there\nThe backend is at \\picqueenfish_Database_CURRENT_be.accdb\n\n\nProposed System\n\nTBD\n\n\n\nProposed Front-End\n\nTBD\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "databases/BioSamples.html",
-    "href": "databases/BioSamples.html",
-    "title": "Biological Samples",
+    "objectID": "databases/SPA.html",
+    "href": "databases/SPA.html",
+    "title": "SPA",
     "section": "",
-    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nCurrent System\n\nFreezerworks\n\nFreezerworks is currently shut down. Vikram pulled the data out of it into an Access database and made a crude front-end for the data so Claudia can verify the data is all there. This file is at A:drivesPIC PSD MonkSeal\n\n\nProposed System\n\nTBD (incorporated into SPA)\n\n\n\nProposed Front-End\n\nTBD\n\n\n\n\n\n Back to top"
+    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\nSPA = Seal Processing App\n\nCurrent System\n\nAccess\n\nLocation: Front-ends are at A:drivesPIC PSD MonkSeal\nBack-end is at \\\\picqueenfish_be.accdb\nWhat each file does\nSPA: The main SPA front end. Used to enter and view data\nSPA - Error Checks: Used to run error checks while at IRC. It makes a local copy of the data and runs checks on them to make the process faster\nSPA_export: Used to run ASCII exports from SPA to work with SAS programs\nSPA_Queries: Used to run and save queries on an copy of the SPA data (backend is at \\picqueenfish_Queries_be.accdb)\nSPA_read-only: A read only copy of SPA used by Liz once in a while\nSPA - Mobile: Don’t think it is being used anymore. Used to sync with read only and very limited phone version of SPA\nSPA_export_field_camps: Don’t think it is being used anymore. Export for field camps to export their data\nUsers:\nFor NWHI: An island specific copy of SPA is made for each island when they go out in the field, which is then imported into the master database (at IRC) when the data returns. Brenda lets Vikram know when a dataset is ready to import and Vikram runs the import process. In the field SPA is accessible from multiple laptops in the islands if the field campers requested P2P networking of the laptops\nAt IRC, the database is stored on a shared windows drive and the front-ends are stored on each users computer to access the data\nThe islands we deploy to can vary every year from these one: FFS, LAY, LIS, PHR, KUR, Midway (MDY). We also visit Nihoa-Mokumanamana and Niihau sometimes\nFor MHI: The data is entered into SPA_MHI or imported from island/partner specific google sheets using import programs stored on and run from the virtual machine PICV026. The MHI programs are also stored at A:drivesPIC PSD MonkSeal\nThe import programs rely on a Devart ODBC driver for Google Sheets\n\n\nProposed System\n\nTBD\n\n\n\nProposed Front-End\n\nTBD\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "databases/databases.html",
-    "href": "databases/databases.html",
-    "title": "Databases",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Data Inventory",
     "section": "",
-    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\n\n\n Back to top"
+    "text": "GridTableList\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nAcoustics: Humpback Workflow\n\n\n\nworkflows\n\ncetacean\n\nacoustics\n\n\n\nAssessment workflow development for all species\n\n\n\n\n\n\n\n\n\n\n\n\nAssessment\n\n\n\nworkflows\n\ncetacean\n\nmonkseal\n\nturtle\n\nUMS\n\nacoustics\n\n\n\nAssessment workflow development for all species\n\n\n\n\n\n\n\n\n\n\n\n\nBiological Samples\n\n\n\ndatabases\n\nmonkseal\n\nturtle\n\ncetacean\n\n\n\nBio samples database\n\n\n\n\n\n\n\n\n\n\n\n\nCamp Gear\n\n\n\ndatabases\n\nmonkseal\n\nturtle\n\n\n\nField camp gear database\n\n\n\n\n\n\n\n\n\n\n\n\nCetacean Gear\n\n\n\ndatabases\n\ncetacean\n\n\n\nCetacean visual survey field gear\n\n\n\n\n\n\n\n\n\n\n\n\nCetaceans\n\n\n\ndatabases\n\ncetacean\n\n\n\nCetacean Sighting Database\n\n\n\n\n\n\n\n\n\n\n\n\nMakara\n\n\n\ndatabases\n\ncetacean\n\nacoustics\n\n\n\nMakara Passive Acoustic Database\n\n\n\n\n\n\n\n\n\n\n\n\nSPA\n\n\n\ndatabases\n\nmonkseal\n\n\n\nHawaiian monk seal database\n\n\n\n\n\n\n\n\n\n\n\n\nTDPS\n\n\n\ndatabases\n\nturtle\n\n\n\nSea turtle database\n\n\n\n\n\n\n\n\n\n\n\n\nTurtle Field Data Collection Workflow\n\n\n\nworkflows\n\nturtle\n\n\n\nAssessment workflow development for all species\n\n\n\n\n\nNo matching items\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Categories\n      \n      \n        Contact\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n \n\n\n\nTitle\n\n\n\nContact\n\n\n\nDescription\n\n\n\nCategories\n\n\n\n\n\n\n\n\n\n\n\nCetacean Gear\n\n\nVikram Khurana\n\n\nCetacean visual survey field gear\n\n\ndatabases, cetacean\n\n\n\n\n\n\n\n\n\nCetaceans\n\n\nMarie Hill\n\n\nCetacean Sighting Database\n\n\ndatabases, cetacean\n\n\n\n\n\n\n\n\n\nMakara\n\n\nJennifer McCullough\n\n\nMakara Passive Acoustic Database\n\n\ndatabases, cetacean, acoustics\n\n\n\n\n\n\n\n\n\nSPA\n\n\nVikram Khurana\n\n\nHawaiian monk seal database\n\n\ndatabases, monkseal\n\n\n\n\n\n\n\n\n\nCamp Gear\n\n\nChristy Kozama\n\n\nField camp gear database\n\n\ndatabases, monkseal, turtle\n\n\n\n\n\n\n\n\n\nBiological Samples\n\n\nClaudia\n\n\nBio samples database\n\n\ndatabases, monkseal, turtle, cetacean\n\n\n\n\n\n\n\n\n\nTDPS\n\n\nVikram Khurana\n\n\nSea turtle database\n\n\ndatabases, turtle\n\n\n\n\n\n\n\n\n\nAcoustics: Humpback Workflow\n\n\nAnn Allen\n\n\nAssessment workflow development for all species\n\n\nworkflows, cetacean, acoustics\n\n\n\n\n\n\n\n\n\nAssessment\n\n\nAmanda Bradford & Summer Martin\n\n\nAssessment workflow development for all species\n\n\nworkflows, cetacean, monkseal, turtle, UMS, acoustics\n\n\n\n\n\n\n\n\n\nTurtle Field Data Collection Workflow\n\n\nMarylou Staman\n\n\nAssessment workflow development for all species\n\n\nworkflows, turtle\n\n\n\n\n\n\nNo matching items\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Categories\n      \n      \n        Contact\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nCetacean Gear\n\n\n\ndatabases\n\ncetacean\n\n\n\n\nCetacean visual survey field gear\n\n\n\n\n\n\nVikram Khurana\n\n\nCetaceanGear.qmd\n\n\n12/8/26, 3:42:58 AM\n\n\n\n\n\n\n\n\n\n\n\n\nCetaceans\n\n\n\ndatabases\n\ncetacean\n\n\n\n\nCetacean Sighting Database\n\n\n\n\n\n\nMarie Hill\n\n\nCetaceans.qmd\n\n\n12/8/26, 3:42:58 AM\n\n\n\n\n\n\n\n\n\n\n\n\nMakara\n\n\n\ndatabases\n\ncetacean\n\nacoustics\n\n\n\n\nMakara Passive Acoustic Database\n\n\n\n\n\n\nJennifer McCullough\n\n\nMakara.qmd\n\n\n12/8/26, 3:42:58 AM\n\n\n\n\n\n\n\n\n\n\n\n\nSPA\n\n\n\ndatabases\n\nmonkseal\n\n\n\n\nHawaiian monk seal database\n\n\n\n\n\n\nVikram Khurana\n\n\nSPA.qmd\n\n\n12/8/26, 3:42:58 AM\n\n\n\n\n\n\n\n\n\n\n\n\nCamp Gear\n\n\n\ndatabases\n\nmonkseal\n\nturtle\n\n\n\n\nField camp gear database\n\n\n\n\n\n\nChristy Kozama\n\n\nCampGear.qmd\n\n\n12/8/26, 3:42:58 AM\n\n\n\n\n\n\n\n\n\n\n\n\nBiological Samples\n\n\n\ndatabases\n\nmonkseal\n\nturtle\n\ncetacean\n\n\n\n\nBio samples database\n\n\n\n\n\n\nClaudia\n\n\nBioSamples.qmd\n\n\n12/8/26, 3:42:58 AM\n\n\n\n\n\n\n\n\n\n\n\n\nTDPS\n\n\n\ndatabases\n\nturtle\n\n\n\n\nSea turtle database\n\n\n\n\n\n\nVikram Khurana\n\n\nTDPS.qmd\n\n\n12/8/26, 3:42:58 AM\n\n\n\n\n\n\n\n\n\n\n\n\nAcoustics: Humpback Workflow\n\n\n\nworkflows\n\ncetacean\n\nacoustics\n\n\n\n\nAssessment workflow development for all species\n\n\n\n\n\n\nAnn Allen\n\n\nAC_Humpback_workflow.qmd\n\n\n12/8/26, 3:42:58 AM\n\n\n\n\n\n\n\n\n\n\n\n\nAssessment\n\n\n\nworkflows\n\ncetacean\n\nmonkseal\n\nturtle\n\nUMS\n\nacoustics\n\n\n\n\nAssessment workflow development for all species\n\n\n\n\n\n\nAmanda Bradford & Summer Martin\n\n\nassessment.qmd\n\n\n12/8/26, 3:42:58 AM\n\n\n\n\n\n\n\n\n\n\n\n\nTurtle Field Data Collection Workflow\n\n\n\nworkflows\n\nturtle\n\n\n\n\nAssessment workflow development for all species\n\n\n\n\n\n\nMarylou Staman\n\n\nturtle_1_workflow.qmd\n\n\n12/8/26, 3:42:58 AM\n\n\n\n\n\nNo matching items\n\n\n\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "workflows/assessment.html",
-    "href": "workflows/assessment.html",
-    "title": "Assessment",
+    "objectID": "workflows/AC_Humpback_workflow.html",
+    "href": "workflows/AC_Humpback_workflow.html",
+    "title": "Acoustics: Humpback Workflow",
     "section": "",
-    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nIdeal Vision\n\nAutomated and reproducible pipeline from field data to analysis reports that are repeated (e.g., abundance estimates, injury determination reports) and from analysis results to SARs; data dashboards or other applicable products are maintained with long-term derived datasets for stakeholder access\n\n\n\nProposed System\n\n???\n\n\n\nProposed Front-End\n\n???\n\n\n\n\n\n Back to top"
+    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nIdeal Vision\n\n\n\n\n\n\n\nProposed System\n\n???\n\n\n\nProposed Front-End\n\n???\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "workflows/workflows.html",
-    "href": "workflows/workflows.html",
-    "title": "Workflows",
+    "objectID": "workflows/turtle_1_workflow.html",
+    "href": "workflows/turtle_1_workflow.html",
+    "title": "Turtle Field Data Collection Workflow",
     "section": "",
-    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "ce/ce.html",
-    "href": "ce/ce.html",
-    "title": "Climate & Ecosystems",
-    "section": "",
-    "text": "← Back to ESD Data menu\nData Inventory - no actual data of our own but we serve a lot of data from other Divisions and produce products and web pages"
-  },
-  {
-    "objectID": "ce/ce.html#data-services-and-models",
-    "href": "ce/ce.html#data-services-and-models",
-    "title": "Climate & Ecosystems",
-    "section": "Data Services and Models",
-    "text": "Data Services and Models\n\nSatellite data/CoastWatch\n\nDeveloped specifically for climate and ecosystem work\n\nSpecies Distribution Models\n\nEcoCast\nWhaleWatch\nTurtleWatch (TOTAL)\nTop Predator\nMore/future\n\nCCIEA\n\nIndicator dashboard\nWhale Entanglement dashboard\nESR data uploader\n\nMultiple PI data uploads +Ports data to ERDDAP\n\nESR technical documentation\nImages for IEA/CCIEA project pages\n\nSWFSC/ESD\n\nCalCOFI Farallon Institute Seabirds\nCalCOFI NOAA (lots of stuff!)\nCalCOFI SIO Hydrographic Bottle Data, Cast Data\n\nSWFSC Other Division Products/ Data on inPort\n\nFED\n\nRockfish Cruise data - ERDDAP\nJSATS California Fish Tracking\nThiamine Deficiency in California Salmon\nSacramento River Valley Salmonid Tagging Project\nCalifornia Current Trophic Database (Food Habits, Predator/Prey Taxonomy)\nCalifornia South Delta Acoustic Telemetry\n\n\nFRD\n\nCalifornia Current Pelagic Fish Surveys, 1950-1989 (Bathythermograph, Night Scout Data, Visual Scout Data, Anchovy Schools, Age Data, Length Frequencies, Species Composition)\nBillfish Tagging Program\nCPS Trawl Life History (Haul Catch Data, Specimen Data, Length Frequency Data, Nearshore Set Catch Data, Nearshore Specimen Data)\nInternational Billfish Angler Survey\nCCS Species Distribution Models for coastal pelagic species\nCCS Projections for northern anchovy\nSardine Potential Habitat\nSwordfish, Albacore tuna, Bluefin diet\nHighly Migratory Species (Biomass, REcruitment)\n\nModels: operational running & services/output\n\nMarine Heat Wave (ESD)\nCVTEMP (FED)\nSpecies Distribution Models (ESD)\n\nWeb pages/services"
-  },
-  {
-    "objectID": "calcofi/calcofi.html",
-    "href": "calcofi/calcofi.html",
-    "title": "CalCOFI",
-    "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\n\nStewardship\n\nEd is the db manager for NOAA. All CalCOFI staff currently assisting with data entry\nWorking closely with Erin Satterthwaite, Ben Best, and others at Scripps\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "amlr/finfish.html",
-    "href": "amlr/finfish.html",
-    "title": "Finfish trawl surveys",
-    "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\nLocal files, on their way to Shared Drives\nFinfish and Benthic Research in the Antarctic\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "amlr/video.html",
-    "href": "amlr/video.html",
-    "title": "Video logger imagery",
-    "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\n\nShared Drives\ncams\n\npenguin cam (active)\nAFS cam (not active)\nleopard seal critter cam (not active)\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "amlr/bio-logger.html",
-    "href": "amlr/bio-logger.html",
-    "title": "Bio-logger",
-    "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\n\nData is scattered. On its way to Shared Drives.\nSubsections have been archived\nHigh priority, needs much cleaning time, and archiving\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "amlr/seafloor_imagery.html",
-    "href": "amlr/seafloor_imagery.html",
-    "title": "Seafloor imagery",
-    "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\nShared Drives\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "amlr/cruise.html",
-    "href": "amlr/cruise.html",
-    "title": "Antarctic Cruise Data",
-    "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\n\nHydrography(?)\n\nSQL Server database on Estrella\n**needs archiving\n\n\n\nAcoustics\n\nFiles in Shared Drive\nneeds archiving\n\n\n\nNon-AMLR cruise data\n\nSQL Server database on Estrella, restricted access. No front end\nData shared by collaborators - no archiving\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "sos/env_mooring.html",
-    "href": "sos/env_mooring.html",
-    "title": "Environmental Mooring",
-    "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\n\nSome Google Drive, some GCS Buckets\nNeeds much cleaning time, and archiving\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "sos/acoustic_glider.html",
-    "href": "sos/acoustic_glider.html",
-    "title": "Active Acoustic Glider",
-    "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\n\nData in dev buckets\nHopefully AA SI tie-ins, both for archiving and AI/ML processing\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "sos/sos.html",
-    "href": "sos/sos.html",
-    "title": "SOS",
-    "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\nThe SOS group uses multiple autonomous marine platforms to gather physical, chemical, and biological ocean data. This data is essential for long-term ecosystem monitoring and supporting fisheries management in regions like the California Current and the Antarctic Peninsula.\nGlider Lab Manual\nGlider and Mooring Database\n\nGlider & mooring devices/builds/deployments\n\nSQL Server database on Estrella to track devices/builds. Access front end.\n\nFront end: https://github.nmfs.local/sam-woodman/amlr-technology-database\nWould looove to move away from SQL Server, and Access, to something more wholistic.\n\nesdglider scrapes info from database\n\nFleet Status (working to move away from this)\n\nPerhaps add who does what?\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "gcp/gcp.html",
-    "href": "gcp/gcp.html",
-    "title": "GCP",
-    "section": "",
-    "text": "← Back to ESD Data menu\n  \n\n\n\n\n\n\nTwo GCP projects managed by Sam:\n\nDev: ggn-nmfs-usamlr-dev-7b99\n\nSam is project/editor, can handle all permissions\n\nProd: ggn-nmfs-swfscesd-prod-1\n\nOCIO grants permissions, although Sam is eg storage.admin\n\nTerraform code: https://github.nmfs.local/sam-woodman/esd-gcp-iac\n\nNeed a) someone else familiar with Terraform and GCP project management, and b) a system for this to work with multiple people managing\n\n\nERDDAP project\n\nDev: ggn-nmfs-swfscerddap-dev-1\n\n\n\n\n\n Back to top"
+    "text": "← Back to PSD Data menu\n  \n\n\n\n\n\n\n\n\n\n\n\nIdeal Vision\n\n\n\n\n\n\n\nProposed System\n\n???\n\n\n\nProposed Front-End\n\n???\n\n\n\n\n\n Back to top"
   }
 ]
