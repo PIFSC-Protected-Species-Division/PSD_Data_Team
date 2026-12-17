@@ -21,7 +21,7 @@ contact: Christy Kozama
 
 ### Workflow Planning
 
--TBD
+![](images/field_camp_gear-PI-261217.png){fig-align="left"}
 
 ### Proposed Front-End
 
