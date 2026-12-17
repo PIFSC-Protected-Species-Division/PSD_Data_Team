@@ -8,7 +8,7 @@ format:
     grid:
       body-width: 1200px
 image: images/CampGear_Icon.jpg
-categories: [databases,monkseal,turtle,gear]
+categories: [databases,monkseal,turtle]
 description: Field camp gear database
 contact: Christy Kozama
 ---
@@ -27,7 +27,7 @@ The backend is at \\picqueenfish\PSD\databases\Gear\_Database_CURRENT_be.accdb
 
 ### Proposed System
 
-- Current system is not accessible to users unless they use a virtual machine to work off the network. Want a system that users can access via wifi
+- Current system is not accessible to users unless they use a virtual machine to work off the network. Want a system that users can access via wifi. We use the field camp gear database to inventory every piece of gear that we send to the field, from consumables like band-aids and toilet paper to large items like tents, generators, solar panels, freezers, etc. The current field camp gear database has over 1500 individual items. These items can be sorted by individual field camp site, so that field camp leads can inventory the gear for their specific site.
 
 ### Proposed Front-End
 
