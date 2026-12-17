@@ -27,7 +27,7 @@ The backend is at \\picqueenfish\PSD\databases\Gear\_Database_CURRENT_be.accdb
 
 ### Proposed System
 
-- TBD
+- Current system is not accessible to users unless they use a virtual machine to work off the network. Want a system that users can access via wifi
 
 ### Proposed Front-End
 
