@@ -8,7 +8,7 @@ format:
     grid:
       body-width: 1200px
 image: images/CetaceanGear_Icon.jpg
-categories: [databases,cetacean]
+categories: [databases,cetacean,gear]
 description: Cetacean visual survey field gear
 contact: Vikram Khurana
 ---

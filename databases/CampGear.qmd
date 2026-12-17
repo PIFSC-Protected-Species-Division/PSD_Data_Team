@@ -8,7 +8,7 @@ format:
     grid:
       body-width: 1200px
 image: images/CampGear_Icon.jpg
-categories: [databases,monkseal,turtle]
+categories: [databases,monkseal,turtle,gear]
 description: Field camp gear database
 contact: Christy Kozama
 ---
