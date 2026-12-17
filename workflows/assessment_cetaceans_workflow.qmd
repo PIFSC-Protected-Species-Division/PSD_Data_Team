@@ -16,7 +16,7 @@ contact: Amanda Bradford, Marie Hill, Janelle Gardner
 
 ### Ideal Vision
 
-* Automated and reproducible pipeline from visual field data to analysis reports that are repeated (e.g., abundance estimates, injury determination reports) and from analysis results to SARs; data dashboards or other applicable products are maintained with long-term derived datasets for stakeholder access
+* Automated and reproducible pipeline from data to analysis reports that are repeated (e.g., abundance estimates, injury determination reports) and from analysis results to SARs; data dashboards or other applicable products are maintained with long-term derived datasets for stakeholder access
 
 ### Current Status
 
