@@ -1,5 +1,12 @@
 [
   {
+    "listing": "/about.html",
+    "items": [
+      "/databases/databases.html",
+      "/workflows/workflows.html"
+    ]
+  },
+  {
     "listing": "/index.html",
     "items": [
       "/workflows/PAM_DASBR_workflow.html",
@@ -11,19 +18,14 @@
       "/workflows/assessment_cetaceans_workflow.html",
       "/databases/CetaceanGear.html",
       "/databases/Cetaceans.html",
+      "/workflows/operations_fieldcampdeploy_workflow.html",
       "/workflows/operations_fieldcampgear_workflow.html",
       "/workflows/turtle_HonuCount_workflow.html",
       "/databases/Makara.html",
+      "/workflows/operations_purchasing_workflow.html",
       "/databases/SPA.html",
       "/databases/TDPS.html",
       "/workflows/turtle_1_workflow.html"
-    ]
-  },
-  {
-    "listing": "/about.html",
-    "items": [
-      "/databases/databases.html",
-      "/workflows/workflows.html"
     ]
   }
 ]
