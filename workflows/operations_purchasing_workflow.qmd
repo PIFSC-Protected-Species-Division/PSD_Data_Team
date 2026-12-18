@@ -1,0 +1,28 @@
+---
+title: "PSD Purchasing Workflow"
+sidebar: main-docs
+format:
+  html:
+    toc: true
+    toc-depth: 5
+    grid:
+      body-width: 1200px
+image: images/purchasing_icon.png
+categories: [workflows,turtle,monkseal,cetacean,gear]
+description: Purchasing workflow to PSD p-card holders.
+contact: Christy Kozama, Kym Yano, Claudia Cedillo, Hope Ronco
+---
+
+![](images/purchasing_icon.png){fig-align="left" width="250"}
+
+### Ideal Vision
+
+- TBD
+
+### Workflow Planning
+
+- TBD
+
+### Proposed Front-End
+
+- TBD
