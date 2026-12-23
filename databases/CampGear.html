@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -44,9 +44,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-99acc5a622dc02486a6cb98ce1e5f563.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
@@ -426,13 +426,13 @@ ul.task-list li input[type="checkbox"] {
 <section id="proposed-system" class="level3">
 <h3 class="anchored" data-anchor-id="proposed-system">Proposed System</h3>
 <ul>
-<li>Current system is not accessible to users unless they use a virtual machine to work off the network. Want a system that users can access via wifi. We use the field camp gear database to inventory every piece of gear that we send to the field, from consumables like band-aids and toilet paper to large items like tents, generators, solar panels, freezers, etc. The current field camp gear database has over 1500 individual items. These items can be sorted by individual field camp site, so that field camp leads can inventory the gear for their specific site.</li>
+<li>Current system is not accessible to users unless they use a virtual machine to work off the network. Want a system that users can access via wifi or over cellular data. We use the field camp gear database to inventory every piece of gear that we send to the monk seal and sea turtle research field camps, from consumables like band-aids and toilet paper to large items like tents, generators, solar panels, freezers, etc. The current field camp gear database has over 1500 individual items. These items can be sorted by individual field camp site, so that field camp leads can inventory the gear for their specific site. This is especially helpful in the weeks before deployment to determine where individual items are stored. Storage containers include 5 gallon buckets, pallet tubs, pelican cases, and pallets. I would like to incorporate the storage containers into the gear inventory so that I know when to purchase additional buckets, or a pallet tub is cracked and in need of replacement. The gear database is heavily used upon return from the field, when every item must be cleaned, packed and inventoried for the following field season. The gear database is used to generate purchase lists and has categories including medicine, chemicals, boat parts, etc so that we can generate purchase lists specific to certain vendors. Each item has a required quantity, so that we know how much of each item to purchase once the inventory is complete at the end of a field season. The inventory date is important, because this is generally the most reliable way of knowing whether the inventory is accurate. If something has not been inventoried in over a year, I assume it is not accurate.</li>
 </ul>
 </section>
 <section id="proposed-front-end" class="level3">
 <h3 class="anchored" data-anchor-id="proposed-front-end">Proposed Front-End</h3>
 <ul>
-<li>would like this to be an app, or something similar, easily accessible on phone over wifi or cell service, without the need for network access</li>
+<li>would like this to be an app, or something similar, easily accessible on phone over wifi or cell service, without the need for network access. I would love a barcode type system, similar to what is used in retail, so that each item can be tracked individually with a sticker. The inventory process needs to be thorough to generate accurate purchase lists so that we don’t end up purchasing additional items beyond our needs, but it needs to be more user friendly and accessible. At the moment, very few program staff know how to use the field camp gear database and field staff typically only learn the basics. These restrictions cause a major bottleneck in the amount of time and effort it creates to inventory the field camp gear. I would like a way to track quantities of items as well as service dates for things that require regular servicing, such as watermakers and life rafts. I would like some form of printed and laminated list, or a barcode, that I can place on larger containers, such as pallet tubs and pelican cases, to aid with packing, so that field staff know exactly what to pack in each container. Maybe photos with image recognition would be a helpful way to inventory contents of buckets and other containers. The contents could be spread out on a table, a photo taken, and the contents automatically populated into an online form for a human to correct and make edits as needed. Then that online form can generate a barcode that can be applied to the top of the bucket or pallet tub that when scanned, results in an accurate list of the contents.</li>
 </ul>
 
 
