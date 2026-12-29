@@ -28,3 +28,5 @@ Freezerworks is currently shut down. Vikram pulled the data out of it into an Ac
 ### Proposed Front-End
 
 - TBD
+
+Link to more info: [Bio Samples Database(s) Information](https://docs.google.com/document/d/1VZkvmuq6DnSrcrIdSAtgSmBxHnAZCB70QEB6IWwalHQ/edit?usp=sharing){target="_blank"}
